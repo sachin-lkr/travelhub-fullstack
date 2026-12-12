@@ -16,51 +16,50 @@ import service5 from "../src/assets/service5.webp"
 import service6 from "../src/assets/service6.webp"
 import { FaPlay } from "react-icons/fa";
 
-export const service=[
+export const service = [
   {
-    name:"Padar Island",
-    loction:"indonesia",
-    image:service1,
-    icons:FaPlay,
-  },
-   {
-    name:"Padar Island",
-    loction:"india",
-    image:service2,
-    icons:FaPlay,
-  },
-   {
-    name:"Padar Island",
-    loction:"japan",
-    image:service3,
-    icons:FaPlay,
+    name: "Padar Island",
+    location: "Indonesia",
+    image: service1,
+    icons: FaPlay,
   },
   {
-    name:"Padar Island",
-    loction:"japan",
-    image:service4,
-    icons:FaPlay,
+    name: "Palolem Beach",
+    location: "India",
+    image: service2,
+    icons: FaPlay,
   },
   {
-    name:"Padar Island",
-    loction:"japan",
-    image:service5,
-    icons:FaPlay,
+    name: "Arashiyama Bamboo Grove",
+    location: "Japan",
+    image: service3,
+    icons: FaPlay,
   },
   {
-    name:"Padar Island",
-    loction:"japan",
-    image:service6,
-    icons:FaPlay,
-  }
-  
-]
+    name: "Lake Ashinoko",
+    location: "Japan",
+    image: service4,
+    icons: FaPlay,
+  },
+  {
+    name: "Furano Flower Hills",
+    location: "Japan",
+    image: service5,
+    icons: FaPlay,
+  },
+  {
+    name: "Ishigaki Blue Lagoon",
+    location: "Japan",
+    image: service6,
+    icons: FaPlay,
+  },
+];
 
 export const tourpackages = [
   {
     name: "Thailand Temples & Beach Getaway",
     about:
-      "Rhoncus feugiat imperdiet per dolor adipiscing accumsan aenean turpis vivamus suspendisse ante ultrices felis primis.",
+      "Explore historic temples in Bangkok and relax on sunny tropical beaches with smooth transfers and guided sightseeing.",
     btn: "View Tour Detail",
     price: "$299",
     days: "4D/3N",
@@ -70,7 +69,7 @@ export const tourpackages = [
   {
     name: "Swiss Alps & Scenic Train Journey",
     about:
-      "Rhoncus feugiat imperdiet per dolor adipiscing accumsan aenean turpis vivamus suspendisse ante ultrices felis primis.",
+      "Ride panoramic mountain trains through snow-capped peaks, alpine valleys, and scenic viewpoints with comfortable stays.",
     btn: "View Tour Detail",
     price: "$199",
     days: "2D/4N",
@@ -80,7 +79,7 @@ export const tourpackages = [
   {
     name: "New York & Las Vegas City Escape",
     about:
-      "Rhoncus feugiat imperdiet per dolor adipiscing accumsan aenean turpis vivamus suspendisse ante ultrices felis primis.",
+      "Experience famous city landmarks, vibrant evening streets, and smooth intercity travel across New York and Las Vegas.",
     btn: "View Tour Detail",
     price: "$399",
     days: "7D/4N",
@@ -90,7 +89,7 @@ export const tourpackages = [
   {
     name: "Australia Wildlife & Reef Adventure",
     about:
-      "Rhoncus feugiat imperdiet per dolor adipiscing accumsan aenean turpis vivamus suspendisse ante ultrices felis primis.",
+      "Discover colorful coral reefs, coastal boat tours, and native wildlife with well-planned daily itineraries.",
     btn: "View Tour Detail",
     price: "$499",
     days: "8D/2N",
@@ -100,7 +99,7 @@ export const tourpackages = [
   {
     name: "Iceland Northern Lights Discovery",
     about:
-      "Rhoncus feugiat imperdiet per dolor adipiscing accumsan aenean turpis vivamus suspendisse ante ultrices felis primis.",
+      "Watch for northern lights away from city glare with experienced guides, volcanic scenery, and cozy overnight stays.",
     btn: "View Tour Detail",
     price: "$599",
     days: "1D/2N",
@@ -110,7 +109,7 @@ export const tourpackages = [
   {
     name: "Egypt Pyramids & Nile Cruise Tour",
     about:
-      "Rhoncus feugiat imperdiet per dolor adipiscing accumsan aenean turpis vivamus suspendisse ante ultrices felis primis.",
+      "Visit ancient pyramids, heritage sites, and enjoy a relaxing Nile river cruise with helpful local guidance.",
     btn: "View Tour Detail",
     price: "$279",
     days: "9D/3N",
@@ -124,18 +123,18 @@ export const features = [
     icon: FaBox,
     name: "Professional Tour Guide",
     about:
-      "Augue nisi porttitor lobortis pharetra molestie conubia commodo duis. Himenaeos mi mollis odio parturient arcu cubilia.",
+      "Travel with knowledgeable local guides who share helpful route tips, cultural insights, and smooth on-ground support.",
   },
   {
     icon: RiVerifiedBadgeFill,
     name: "Certified Travel Agency",
     about:
-      "Augue nisi porttitor lobortis pharetra molestie conubia commodo duis. Himenaeos mi mollis odio parturient arcu cubilia.",
+      "Book with confidence through verified stays, clear pricing, and dependable trip planning from start to finish.",
   },
   {
     icon: BiSupport,
     name: "24/7 Premium Support",
     about:
-      "Augue nisi porttitor lobortis pharetra molestie conubia commodo duis. Himenaeos mi mollis odio parturient arcu cubilia.",
+      "Get round-the-clock assistance for schedule updates, travel questions, and urgent help whenever you are on your trip.",
   },
 ];

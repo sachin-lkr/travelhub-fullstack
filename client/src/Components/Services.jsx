@@ -9,7 +9,7 @@ import service5 from "../assets/service5.webp";
 import service6 from "../assets/service6.webp";
 import { FaPlay } from "react-icons/fa";
 import service1 from "../assets/service1.webp";
-import { service } from "../Content";
+import {service } from "../Content";
 
 function Services() {
   useEffect(() => {
