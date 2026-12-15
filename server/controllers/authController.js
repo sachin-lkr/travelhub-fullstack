@@ -31,7 +31,7 @@ async function registerUserController(req, res) {
   });
 
   const token = jwt.sign(
-    { id: user._id, username: user.username },
+    { id: user._id, username: user.username,role:user.role },
     process.env.JWT_SECRET,
     { expiresIn: "1d" },
   );
@@ -49,6 +49,7 @@ async function registerUserController(req, res) {
       id: user._id,
       username: user.username,
       email: user.email,
+      role:user.role,
     },
   });
 }
@@ -73,7 +74,7 @@ async function loginUserController(req, res) {
   }
 
   const token = jwt.sign(
-    { id: user._id, username: user.username },
+    { id: user._id, username: user.username,role:user.role },
     process.env.JWT_SECRET,
     { expiresIn: "1d" },
   );
@@ -90,6 +91,7 @@ async function loginUserController(req, res) {
       id: user._id,
       username: user.username,
       email: user.email,
+      role:user.role,
     },
   });
 }
@@ -113,7 +115,7 @@ async function logoutUserController(req, res) {
 }
 
 async function getMeController(req, res) {
-  const user = await userModel.findById(req.user.id);
+  const user = await userModel.findById(req.user._id);
 
   res.status(200).json({
     message: "User details fetched successfully",
@@ -121,6 +123,7 @@ async function getMeController(req, res) {
       id: user._id,
       username: user.username,
       email: user.email,
+      role:user.role
     },
   });
 }

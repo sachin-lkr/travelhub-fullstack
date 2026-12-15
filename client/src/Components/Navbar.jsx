@@ -2,26 +2,54 @@ import React, { useEffect, useState } from "react";
 import { LuMenu } from "react-icons/lu";
 import { RxCross2 } from "react-icons/rx";
 
-const link = ["Home", "About", "Services", "Packages", "Why Us", "Contact"];
+const link = [
+  { name: "Home", href: "#home" },
+  { name: "About", href: "#about" },
+  { name: "Services", href: "#services" },
+  { name: "Packages", href: "#packages" },
+  { name: "Why Us", href: "#why-us" },
+  { name: "Contact", href: "#contact" },
+];
 
 function Navbar() {
   const [show, setShow] = useState(false);
+  const [isLoginOpen, setIsLoginOpen] = useState(false);
+
+  const handleOpenLogin = () => {
+    setShow(false);
+    setIsLoginOpen(true);
+  };
   return (
     <nav className="text-white w-full fixed z-50 bg-black/60">
       <div className=" max-w-7xl mx-auto  flex justify-between items-center lg:px-20 sm:px-10 px-2 py-4">
         {/* logo */}
-        <h1 className="text-4xl font-bold">
+        <a href="#home" className="text-4xl font-bold">
           Travel<span className="text-orange-500">Hub</span>
-        </h1>
+        </a>
         {/* navLink */}
         <ul className="hidden lg:flex gap-8 items-center font-bold">
-          {link.map((item, index) => {
+          {link.map((item) => {
             return (
-              <li key={index}>
-                <a href="#">{item}</a>
+              <li key={item.name}>
+                <a
+                  href={item.href}
+                  className="hover:text-orange-500
+                  transition-colors"
+                >
+                  {item.name}
+                </a>
               </li>
             );
           })}
+           <li>
+                <button
+                  type="button"
+                  onClick={handleOpenLogin}
+                  className=" bg-orange-500 hover:bg-orange-600 text-white px-4 py-1 rounded-md text-xl font-semibold transition cursor-pointer"
+                >
+                  Login
+                </button>
+              </li>
         </ul>
         <div className="md:hidden">
           {/* Menu Icon */}
@@ -39,11 +67,20 @@ function Navbar() {
             />
 
             <ul className="flex justify-center items-center flex-col text-3xl gap-y-6">
-              {link.map((item, index) => (
-                <li key={index} onClick={() => setShow(false)}>
-                  <a href="#">{item}</a>
+              {link.map((item) => (
+                <li key={item.name} onClick={() => setShow(false)}>
+                  <a href={item.href}>{item.name}</a>
                 </li>
               ))}
+              <li>
+                <button
+                  type="button"
+                  onClick={handleOpenLogin}
+                  className="mt-2 bg-orange-500 hover:bg-orange-600 text-white px-8 py-2.5 rounded-md text-xl font-semibold transition cursor-pointer"
+                >
+                  Login
+                </button>
+              </li>
             </ul>
           </div>
         </div>
