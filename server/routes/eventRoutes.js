@@ -1,4 +1,4 @@
-import express from "express"
+import {Router} from "express"
 import {authUser,admin} from "../middleware/authMiddleware.js"
 import {getAllEvents,getEventById, createEvent,updateEvent,deleteEvent}from "../controllers/eventController.js"
 

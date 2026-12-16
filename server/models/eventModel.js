@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import userModel from "./userModel";
+import userModel from "./userModel.js";
 
 const eventSchema = new mongoose.Schema(
   {
@@ -42,7 +42,7 @@ const eventSchema = new mongoose.Schema(
     },
     createdBy:{
       type:mongoose.Schema.Types.ObjectId,
-      ref:User,
+      ref:"users",
       required:true,
     }
   },
